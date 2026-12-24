@@ -158,13 +158,13 @@ Reopen QuPath. **HCC algorithm** appears in the **Extensions** menu.
 
 1. Open a slide and select **Extensions → HCC algorithm**.
 2. Select **Tumor bed identification**. The whole slide is processed and the predicted tumour bed is added as red annotations with the class `Tumor`.
-3. Inspect the outline and correct it with the QuPath annotation tools if needed. Delete the previous outline before repeating step 2, as new annotations are added to existing ones.
-4. Select **Tumor bed classification**. All `Tumor` annotations are processed. If none exist, the selected annotations are used instead.
+3. Inspect the outline and correct it with the QuPath annotation tools if needed. 
+4. Select **Tumor bed classification**. All `Tumor` annotations are processed.
 5. Choose a location for the PDF report, or cancel to skip it.
 
 ### Read the extension results
 
-Classification adds one annotation per detected component. Dying tumour is counted as necrosis, so four classes are reported.
+Classification adds one annotation per detected component.
 
 | Component | QuPath class | Colour |
 | --- | --- | --- |
