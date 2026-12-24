@@ -1,8 +1,8 @@
 # QuPath extension for HCC
 
-A [QuPath](https://qupath.github.io) 0.7.0 extension that finds the tumour bed on HCC whole-slide images and classifies its tissue. The ONNX models run on the user's own computer, on an NVIDIA GPU when available and on the CPU otherwise.
+This [QuPath](https://qupath.github.io) 0.7.0 extension identifies the tumour bed on HCC whole-slide images and classifies its components. It runs ONNX models on the local computer, with CUDA when available and CPU otherwise.
 
-**Research use only.** To install and use it, see the [main README](../README.md#install-the-qupath-extension-windows).
+**Research use only.** Installation and usage are described in the [main README](../README.md#qupath-extension).
 
 ## Build
 
