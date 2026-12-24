@@ -1,0 +1,12 @@
+torch>=2.6,<3
+torchvision>=0.21,<1
+timm>=1.0,<2
+numpy>=1.26,<3
+opencv-python-headless>=4.9,<5
+Pillow>=10,<13
+openslide-python>=1.4,<2
+openslide-bin>=4,<5
+tifffile>=2025.5.26
+zarr>=3.1,<4
+imagecodecs>=2025.3.30
+openpyxl>=3.1,<4
