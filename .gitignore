@@ -1,0 +1,92 @@
+# =========================
+# Model weights (never commit)
+# =========================
+models/
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.hdf5
+*.pb
+*.tflite
+
+# =========================
+# Slides, patient data and results (never commit)
+# =========================
+/data/
+/results/
+*.svs
+*.ndpi
+*.tif
+*.tiff
+*_HCC_Report.pdf
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+.ipynb_checkpoints/
+
+# =========================
+# Java and Gradle (QuPath extension)
+# =========================
+*.class
+*.log
+hs_err*.log
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+docs/
+.gradle/
+build/
+gradle.properties
+target/
+deploy/
+log/
+# The Gradle wrapper is needed to build the extension, so keep it
+!qupath-extension-hcc/gradle/wrapper/gradle-wrapper.jar
+!qupath-extension-hcc/gradle/wrapper/gradle-wrapper.properties
+
+# Local QuPath projects
+*.qpproj
+**/project/data/
+**/project/classifiers/
+
+# =========================
+# IDEs and editors
+# =========================
+.idea/
+*.iml
+*.iws
+out/
+.project
+.classpath
+.settings/
+bin/
+.vscode/
+
+# =========================
+# OS and temporary files
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+*thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+*.tmp
+*.bak
+*.swp
+*~.nib

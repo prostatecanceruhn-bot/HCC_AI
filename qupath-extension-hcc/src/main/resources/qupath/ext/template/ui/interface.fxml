@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<fx:root type="VBox" spacing="15" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1">
+    
+    <padding>
+        <Insets topRightBottomLeft="15"/>
+    </padding>
+        
+    <!-- Buttons with fx:id so we can disable them during processing -->
+    <Button fx:id="maskBtn" onAction="#runMasking" text="Tumor bed identification">
+        <Tooltip text="Click to run the tumor bed identification pipeline"/>
+    </Button>
+
+    <Button fx:id="patchBtn" onAction="#runPatchClassifier" text="Tumor bed classification">
+        <Tooltip text="Click to run the tumor bed classification pipeline"/>
+    </Button>
+
+    <!-- The Loader / Spinner -->
+    <HBox spacing="10" alignment="CENTER">
+        <ProgressIndicator fx:id="loadingSpinner" visible="false" managed="false" prefWidth="25" prefHeight="25"/>
+        <Label fx:id="statusLabel" text="Processing..." visible="false" managed="false" style="-fx-text-fill: #555555; -fx-font-style: italic;" />
+    </HBox>
+
+</fx:root>
