@@ -7,17 +7,14 @@ AI tools for hepatocellular carcinoma (HCC) whole-slide images. They find the tu
 | Folder | What it is | Who needs it |
 | --- | --- | --- |
 | [`hcc/`](hcc/) | Python command-line pipeline for tumour-bed segmentation and tissue classification | Researchers processing slides in batches |
-| [`qupath-extension-hcc/`](qupath-extension-hcc/) | Extension that runs the models inside [QuPath](https://qupath.github.io) with two buttons | Anyone analysing slides. |
+| [`qupath-extension-hcc/`](qupath-extension-hcc/) | Extension that runs the models inside [QuPath](https://qupath.github.io)  | For pathologists |
 
-**The model weights are not in this repository.** Request them from the study team. Slides and patient data are not included either.
 
 **Contents:** [Python pipeline](#python-pipeline) · [Install the extension](#install-the-qupath-extension-windows) · [Use the extension](#use-the-qupath-extension) · [Build from source](#build-the-extension-from-source)
 
 ## Python pipeline
 
 The [`hcc/`](hcc/) package covers segmentation and five-class patch inference with slide-level reporting. Training and tumour-level aggregation are outside this release. Clinical images are excluded.
-
-The Python pipeline uses PyTorch checkpoints, while the extension uses ONNX files. The segmentation models are not interchangeable: the first input has 5 channels here and 7 in the ONNX version, which repeats the intensity map three times. The Python pipeline also reports dying tumour as a separate fifth class, which the extension counts as necrosis.
 
 ### Install
 
